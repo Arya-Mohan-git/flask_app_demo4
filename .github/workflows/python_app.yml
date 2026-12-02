@@ -35,4 +35,4 @@ jobs:
           
       - name: Build Verification
         run: |
-          python -c "from app import app; print('Build Successful')"
+          python app.py
